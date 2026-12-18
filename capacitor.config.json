@@ -1,0 +1,7 @@
+{
+  "appId": "com.sukkhaphapdi.app",
+  "appName": "สุขภาพดีด้วยตัวเอง",
+  "webDir": "www",
+  "backgroundColor": "#F4F7F6",
+  "android": { "allowMixedContent": false }
+}
